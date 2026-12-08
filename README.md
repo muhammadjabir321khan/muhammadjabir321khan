@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00A6FF&center=true&vCenter=true&width=600&lines=Hi+I'm+Muhammad+Jaber;Full+Stack+Laravel+%7C+Developer;Clean+Code+%7C+Scalable+Apps+%7C+API+Expert" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00A6FF&center=true&vCenter=true&width=650&lines=Hi+I'm+Muhammad+Jaber+%F0%9F%91%8B;Full+Stack+Developer+%7C+Laravel+%C2%B7+Vue+%C2%B7+React+%C2%B7+Node;Trading+Platforms+%7C+AI-powered+CRMs+(LLM%2FRAG)" />
 </h1>
 
 <p align="center">
@@ -11,63 +11,61 @@
 
 ## 🚀 About Me
 
-💻 Full Stack Developer (Laravel + Vue + React)  
-🏢 Working at Carpe diem  
-🌍 Based in Pakistan 🇵🇰  
-⚡ Passionate about clean architecture, APIs & performance  
+- 💻 Full Stack Developer with **4+ years** of experience — Laravel/PHP, Vue.js, React, Node.js, Next.js
+- 🏢 Currently at **Apex Aora Innovations**, building a **trading platform** (Node.js / Next.js) and a **Laravel CRM with LLM & RAG integrations**
+- 🌍 Based in **Dubai, UAE** 🇦🇪
+- ⚡ Passionate about clean architecture, scalable APIs & performance
+- 📫 Open to opportunities — reach me on [LinkedIn](https://www.linkedin.com/in/muhammad-jaber-356169245)
 
 ---
 
 ## 🛠 Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=php,laravel,vue,react,nodejs,mysql,git,docker,linux,javascript" />
-
+  <img src="https://skillicons.dev/icons?i=php,laravel,vue,nuxtjs,react,nextjs,nodejs,ts,javascript,tailwind,mysql,redis,docker,aws,linux,git" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 📌 Featured Projects
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=muhammadjabir321khan&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadjabir321khan&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadjabir321khan&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+| Project | Stack |
+|---|---|
+| [Portfolio](https://github.com/muhammadjabir321khan/muhammad-jabir-portfolio) — interactive developer portfolio | HTML · JS |
+| [Shop Wallet](https://github.com/muhammadjabir321khan/shop-wallet) | Laravel · Blade |
+| [Hoopla](https://github.com/muhammadjabir321khan/Hoopla-backend) — API + [frontend](https://github.com/muhammadjabir321khan/Hoopla-frontend) | Laravel · JS |
+| [Job Portal](https://github.com/muhammadjabir321khan/JobPortal-backend) — API + [frontend](https://github.com/muhammadjabir321khan/JobPortal-frontend) | Node.js · JS |
+| [Resida](https://github.com/muhammadjabir321khan/resida) | Laravel · Blade |
 
 ---
 
-## 📌 Featured Skills
+## 🧠 What I Do
 
-- 🔥 Laravel REST APIs  
-- ⚡ Vue.js SPA Development  
-- 🧠 Clean Architecture & Design Patterns  
-- 🚀 Performance Optimization  
-- 🛢 Database Design (MySQL)  
+- 🔥 RESTful APIs & backend architecture with Laravel and Node.js
+- ⚡ SPAs and dashboards with Vue.js / Nuxt and React / Next.js
+- 🤖 LLM & RAG integrations into business apps
+- 🛢 Database design & query optimization (MySQL)
+- ☁️ Deployment with Docker, AWS & Linux
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadjabir321khan&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-jaber-356169245">
-    <img src="https://img.shields.io/badge/LinkedIn-00A6FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/muhammadjabir321khan">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/muhammad-jaber-356169245"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/muhammadjabir321khan/muhammad-jabir-portfolio"><img src="https://img.shields.io/badge/Portfolio-00A6FF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
-
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00A6FF&height=90&section=footer"/>
 </p>
 
-<p align="center">
-  ⚡ “Code. Learn. Improve. Repeat.”
-</p>
+<p align="center">⚡ “Code. Learn. Improve. Repeat.”</p>
